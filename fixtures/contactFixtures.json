@@ -1,0 +1,18 @@
+{
+   "contact":{
+     "firstName":"prachi",
+     "lastName":"karki",
+     "dateOfBirth":"2004-06-03",
+     "email":"prachikarki@gmail.com",
+     "phone": "9861813200",
+     "address":"bansbari",
+     "city":"Kathmandu",
+     "state":"State",
+     "postal":"123",
+     "country":"Nepal"
+    },
+    "contactEdit":{
+        "firstName":"prachi"
+    }
+
+}
